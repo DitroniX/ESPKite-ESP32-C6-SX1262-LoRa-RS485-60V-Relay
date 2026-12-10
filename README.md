@@ -102,14 +102,9 @@ The ESPKite board has been designed to be compact and practical.
 
 ## **Purchase**
 
+Buy ESPKite boards and the complete 868 MHz kit directly from DitroniX. The kit includes a DIN enclosure and antenna. Check the eBay store for current listings.
+
 <p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
-
-
-* DitroniX Shop - You may also pre-order, and order, via the http://ditronix.net 
-
-* eBay - Our STEM SDK boards and accessories are available from our online shops on [eBay](https://www.ebay.co.uk/usr/ditronixuk) 
-
-
 
 ## **Further Information**
 
