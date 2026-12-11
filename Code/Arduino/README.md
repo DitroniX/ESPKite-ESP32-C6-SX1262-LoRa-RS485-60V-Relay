@@ -5,40 +5,62 @@
 
 Open the selected sketch from its own folder in Arduino IDE. Use the board, libraries and serial settings specified in the sketch or its own README, then select the board and port before uploading.
 
-| Folder | Contents |
+### Getting started
+
+| Example or folder | What it provides |
 | --- | --- |
-| [ADC DCV Test](ADC_DCV_Test/) | Arduino sketches. |
-| [C6 Default Port Mapping](C6_Default_Port_Mapping/) | Arduino sketches. |
-| [EEPROM ReadOnly Test](EEPROM_ReadOnly_Test/) | Arduino sketches. |
-| [EEPROM WriteRead Test](EEPROM_WriteRead_Test/) | Arduino sketches. |
-| [External GP15 Input Test](External_GP15_Input_Test/) | Arduino sketches. |
-| [External GP15 Output Test](External_GP15_Output_Test/) | Arduino sketches. |
-| [External GP15 PWM Output Test](External_GP15_PWM_Output_Test/) | Arduino sketches. |
-| [Factory Port Test](Factory_Port_Test/) | Arduino sketches. |
-| [GetMAC Serial Test](GetMAC_Serial_Test/) | Arduino sketches. |
-| [GP02 Mixed Mode GPIO Test](GP02_Mixed_Mode_GPIO_Test/) | Arduino sketches. |
-| [GREEN LED Test](GREEN_LED_Test/) | Arduino sketches. |
-| [I2C Port Scanner Test](I2C_Port_Scanner_Test/) | Arduino sketches. |
-| [LoRa Module Carrier 433MHz Test](LoRa_Module_Carrier_433MHz_Test/) | Arduino sketches. |
-| [LoRa Module Carrier 868MHz Test](LoRa_Module_Carrier_868MHz_Test/) | Arduino sketches. |
-| [LoRa Module TX Packet 433MHz Test](LoRa_Module_TX_Packet_433MHz_Test/) | Arduino sketches. |
-| [LoRa Module TX Packet 868MHz Test](LoRa_Module_TX_Packet_868MHz_Test/) | Arduino sketches. |
-| [LoRa Module TX RS485 Packet 433MHz Test](LoRa_Module_TX_RS485_Packet_433MHz_Test/) | Arduino sketches. |
-| [LoRa Module TX RS485 Packet 868MHz Test](LoRa_Module_TX_RS485_Packet_868MHz_Test/) | Arduino sketches. |
-| [LoRa Point to Point 433MHz Test](LoRa_Point_to_Point_433MHz_Test/) | Arduino sketches. |
-| [LoRa Point to Point 868MHz Test](LoRa_Point_to_Point_868MHz_Test/) | Arduino sketches. |
-| [MicroSD Test](MicroSD_Test/) | Arduino sketches. |
-| [OLED Test](OLED_Test/) | Arduino sketches. |
-| [RED LED Test](RED_LED_Test/) | Arduino sketches. |
-| [Relay Test](Relay_Test/) | Arduino sketches. |
-| [RS-485 EN Toggle Test](RS-485_EN_Toggle_Test/) | Arduino sketches. |
-| [RS-485 TXD Toggle Test](RS-485_TXD_Toggle_Test/) | Arduino sketches. |
-| [RS 485 Comms RX Test](RS_485_Comms_RX_Test/) | Arduino sketches. |
-| [RS 485 Comms TX Test](RS_485_Comms_TX_Test/) | Arduino sketches. |
-| [TMP102 Test](TMP102_Test/) | Arduino sketches. |
-| [User Button Test](User_Button_Test/) | Arduino sketches. |
-| [WiFi Advanced Scan Test](WiFi_Advanced_Scan_Test/) | Arduino sketches. |
-| [WiFi Scan Test](WiFi_Scan_Test/) | Arduino sketches. |
+| [C6 Default Port Mapping](C6_Default_Port_Mapping/) | Check basic board initialization, pin assignments and serial output before testing individual peripherals. |
+| [Factory Port Test](Factory_Port_Test/) | Check basic board initialization, pin assignments and serial output before testing individual peripherals. |
+| [GetMAC Serial Test](GetMAC_Serial_Test/) | Print the Wi-Fi MAC address and ESP chip identifier on the serial console. |
+
+### Metering and calibration
+
+| Example or folder | What it provides |
+| --- | --- |
+| [ADC DCV Test](ADC_DCV_Test/) | Read and report the scaled DC voltage input. |
+
+### Inputs, outputs and I²C peripherals
+
+| Example or folder | What it provides |
+| --- | --- |
+| [EEPROM ReadOnly Test](EEPROM_ReadOnly_Test/) | Read stored EEPROM data and write to address 10 for timing, despite the ReadOnly name. |
+| [EEPROM WriteRead Test](EEPROM_WriteRead_Test/) | Exercise EEPROM access. Check the sketch for writes before running on a board with saved settings. |
+| [External GP15 Input Test](External_GP15_Input_Test/) | Read and report input states against the test setup. |
+| [External GP15 Output Test](External_GP15_Output_Test/) | Exercise the GPIO named in the sketch. |
+| [External GP15 PWM Output Test](External_GP15_PWM_Output_Test/) | Drive the configured PWM output and observe its response. |
+| [GP02 Mixed Mode GPIO Test](GP02_Mixed_Mode_GPIO_Test/) | Exercise a GPIO as both an input and an output. |
+| [GREEN LED Test](GREEN_LED_Test/) | Exercise the named onboard indicator LED. |
+| [I2C Port Scanner Test](I2C_Port_Scanner_Test/) | List addresses that acknowledge on the I²C bus. |
+| [RED LED Test](RED_LED_Test/) | Exercise the named onboard indicator LED. |
+| [Relay Test](Relay_Test/) | Switch the named relay output. Disconnect external loads before running the test. |
+| [TMP102 Test](TMP102_Test/) | Read temperature from the TMP102 sensor. |
+| [User Button Test](User_Button_Test/) | Observe the user-button input and its reported state. |
+
+### Communications
+
+| Example or folder | What it provides |
+| --- | --- |
+| [LoRa Module Carrier 433MHz Test](LoRa_Module_Carrier_433MHz_Test/) | Generate an RF carrier for bench testing at the configured frequency. |
+| [LoRa Module Carrier 868MHz Test](LoRa_Module_Carrier_868MHz_Test/) | Generate an RF carrier for bench testing at the configured frequency. |
+| [LoRa Module TX Packet 433MHz Test](LoRa_Module_TX_Packet_433MHz_Test/) | Transmit a LoRa test packet and verify it on a compatible receiver. |
+| [LoRa Module TX Packet 868MHz Test](LoRa_Module_TX_Packet_868MHz_Test/) | Transmit a LoRa test packet and verify it on a compatible receiver. |
+| [LoRa Module TX RS485 Packet 433MHz Test](LoRa_Module_TX_RS485_Packet_433MHz_Test/) | Exercise LoRa packet transmission using the RS-485 interface. |
+| [LoRa Module TX RS485 Packet 868MHz Test](LoRa_Module_TX_RS485_Packet_868MHz_Test/) | Exercise LoRa packet transmission using the RS-485 interface. |
+| [LoRa Point to Point 433MHz Test](LoRa_Point_to_Point_433MHz_Test/) | Test a direct LoRa link between compatible radios. |
+| [LoRa Point to Point 868MHz Test](LoRa_Point_to_Point_868MHz_Test/) | Test a direct LoRa link between compatible radios. |
+| [RS-485 EN Toggle Test](RS-485_EN_Toggle_Test/) | Toggle the RS-485 transceiver direction pin for a bench check. |
+| [RS-485 TXD Toggle Test](RS-485_TXD_Toggle_Test/) | Toggle the RS-485 transmit signal for bench diagnostics. |
+| [RS 485 Comms RX Test](RS_485_Comms_RX_Test/) | Receive RS-485 traffic and report incoming data on the serial console. |
+| [RS 485 Comms TX Test](RS_485_Comms_TX_Test/) | Send a test message over RS-485 and check it at a receiving device. |
+| [WiFi Advanced Scan Test](WiFi_Advanced_Scan_Test/) | Run the expanded Wi-Fi scan and report nearby networks. |
+| [WiFi Scan Test](WiFi_Scan_Test/) | Scan for nearby Wi-Fi networks and report them to serial. |
+
+### Display and storage
+
+| Example or folder | What it provides |
+| --- | --- |
+| [MicroSD Test](MicroSD_Test/) | Exercise microSD file operations. Use a test card for write tests. |
+| [OLED Test](OLED_Test/) | Exercise the OLED display and verify the output shown. |
 <!-- /ditronix-code-index -->
 
 ------------
