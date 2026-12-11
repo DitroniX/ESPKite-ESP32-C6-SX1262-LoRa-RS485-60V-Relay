@@ -3,9 +3,9 @@
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
 ## Welcome to ESPKite
-[![DitroniX WiKi Pages](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relays/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relays/wiki)
+[![DitroniX WiKi Pages](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relays/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/espkite/)
 
-[![DitroniX FAQ Pages](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20WiKi%20FAQ.png?raw=true)](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/wiki/FAQ)
+[![DitroniX FAQ Pages](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20WiKi%20FAQ.png?raw=true)](https://ditronix.github.io/projects/espkite/FAQ.html)
 
 [![DitroniX Discussions](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true)](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/discussions)
 
@@ -38,7 +38,7 @@ ESPKite Board (850-930MHz)           |  ESPKite Complete Kit  (850-930MHz)    | 
 * EEPROM (24C64 64Kbit with Noise suppression function Built-in power-on reset, POR)
 * Internal High Voltage SMPS (Power directly from 5-60V DC supply).
 * Internal Expansion Ports (I2C and SPI, for Display and MicroSD)
-* Compact board [(79mm x 49mm)](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/wiki/PCB-Dimensions)
+* Compact board [(79mm x 49mm)](https://ditronix.github.io/projects/espkite/PCB-Dimensions.html)
 * 4 x Terminal Blocks
 * Type C USB is connected to a CH343P UART / 5V Power
 * DIN Enclosure Mountable (Maybe alternatively screw fixed)
@@ -112,7 +112,7 @@ Buy ESPKite boards and the complete 868 MHz kit directly from DitroniX. The kit 
 | [Code examples](Code/) for firmware and sketches | [Discussions](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/discussions) for questions and feedback |
 | [Datasheets and information](Datasheets%20and%20Information/) for hardware documentation | [Issues](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/issues) for bug reports and fixes |
 | [Certification](Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/contact/) |
-| [Project wiki](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/wiki) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
+| [Project wiki](https://ditronix.github.io/projects/espkite/) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
 
