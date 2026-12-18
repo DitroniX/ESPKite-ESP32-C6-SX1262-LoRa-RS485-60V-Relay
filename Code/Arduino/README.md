@@ -1,3 +1,7 @@
+## Getting started
+
+Open an example from this folder, read its local README and source configuration, select the matching board and port, install the required libraries, and upload using the documented serial settings.
+
 ## ESPKite, ESP32-C6, SX1262, LoRa, RS485, 5-60V, Relay Outputs
 
 <!-- ditronix-code-index -->
