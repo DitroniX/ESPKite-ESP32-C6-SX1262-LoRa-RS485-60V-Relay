@@ -72,3 +72,6 @@ Code/
 ├── Arduino/
 ```
 
+## Reference documents
+
+- [Board devices and functions](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/wiki/Board-Devices-and-Functions)
