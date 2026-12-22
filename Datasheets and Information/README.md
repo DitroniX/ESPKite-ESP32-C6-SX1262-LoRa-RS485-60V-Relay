@@ -1,18 +1,23 @@
 # ESPKite datasheets and design information
 
+<!-- schematic-pdf-table:start -->
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| E22-900M22S SX1262 1.2606.105 | [Colour](ESPKite%20ESP32C6%20E22-900M22S%20SX1262%201.2606.105%20Schematic.pdf) | Not Available |
+| E22-400M22S SX1268 1.2606.104 | [Colour](ESPKite%20ESP32C6%20E22-400M22S%20SX1268%201.2606.104%20Schematic.pdf) | [BK (black)](ESPKite%20ESP32C6%20E22-400M22S%20SX1268%201.2606.104%20Schematic%20BK.pdf) |
+| E22-900M22S SX1262 1.2606.104 | [Colour](ESPKite%20ESP32C6%20E22-900M22S%20SX1262%201.2606.104%20Schematic.pdf) | [BK (black)](ESPKite%20ESP32C6%20E22-900M22S%20SX1262%201.2606.104%20Schematic%20BK.pdf) |
+| E22-900M22S SX1262 1.2605.102 | Not Available | [BK (black)](ESPKite%20ESP32C6%20E22-900M22S%20SX1262%201.2605.102%20Schematic%20BLK.pdf) |
+<!-- schematic-pdf-table:end -->
+
 <!-- ditronix-resource-guide -->
 
 Hardware reference files, component documents and design graphics available in this folder.
 
 [ESPKite documentation](https://ditronix.github.io/projects/espkite/) · [Certification](../Certification/README.md)
-
-## Schematics and system overviews (PDF)
-
-- [ESPKite ESP32C6 E22-400M22S SX1268 1.2606.104 Schematic BK](ESPKite%20ESP32C6%20E22-400M22S%20SX1268%201.2606.104%20Schematic%20BK.pdf)
-- [ESPKite ESP32C6 E22-400M22S SX1268 1.2606.104 Schematic](ESPKite%20ESP32C6%20E22-400M22S%20SX1268%201.2606.104%20Schematic.pdf)
-- [ESPKite ESP32C6 E22-900M22S SX1262 1.2605.102 Schematic BLK](ESPKite%20ESP32C6%20E22-900M22S%20SX1262%201.2605.102%20Schematic%20BLK.pdf)
-- [ESPKite ESP32C6 E22-900M22S SX1262 1.2606.104 Schematic BK](ESPKite%20ESP32C6%20E22-900M22S%20SX1262%201.2606.104%20Schematic%20BK.pdf)
-- [ESPKite ESP32C6 E22-900M22S SX1262 1.2606.104 Schematic](ESPKite%20ESP32C6%20E22-900M22S%20SX1262%201.2606.104%20Schematic.pdf)
 
 ## Datasheets, manuals and reference PDFs
 
@@ -51,9 +56,6 @@ Hardware reference files, component documents and design graphics available in t
 - [ESPKite Enclosures with Both Labels](ESPKite%20Enclosures%20with%20Both%20Labels.jpg)
 - [ESPKite Enclosures with Label](ESPKite%20Enclosures%20with%20Label.jpg)
 - [ESPKite ESP32C6 E22-400M22S SX1268 1.2605.102](ESPKite%20ESP32C6%20E22-400M22S%20SX1268%201.2605.102.png)
-- [ESPKite ESP32C6 E22-400M22S SX1268 1.2606.104 Schematic](ESPKite%20ESP32C6%20E22-400M22S%20SX1268%201.2606.104%20Schematic.png)
-- [ESPKite ESP32C6 E22-900M22S SX1262 1.2605.102 Schematic](ESPKite%20ESP32C6%20E22-900M22S%20SX1262%201.2605.102%20Schematic.png)
-- [ESPKite ESP32C6 E22-900M22S SX1262 1.2606.104 Schematic](ESPKite%20ESP32C6%20E22-900M22S%20SX1262%201.2606.104%20Schematic.png)
 - [ESPKite Family - Feature](ESPKite%20Family%20-%20Feature.png)
 - [ESPKite KIT - Features (Thumb)](ESPKite%20KIT%20-%20Features%20%28Thumb%29.png)
 - [ESPKite KIT - Features](ESPKite%20KIT%20-%20Features.png)

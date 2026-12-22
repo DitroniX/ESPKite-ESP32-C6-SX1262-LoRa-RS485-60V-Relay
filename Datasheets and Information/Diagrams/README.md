@@ -2,7 +2,7 @@
 
 The editable SVG, PNG preview, and single-page A3 landscape PDF are exports of the same reviewed diagram. PDFs reserve 8 mm print margins.
 
-- **ESPKite, 1.2606.105**: [SVG](espkite-Board-Devices-and-Interfaces-1.2606.105-r2.svg) · [PNG](espkite-Board-Devices-and-Interfaces-1.2606.105-r2.png) · [Printable PDF](espkite-Board-Devices-and-Interfaces-1.2606.105-r2.pdf)
+- **ESPKite, 1.2606.105**: [SVG](espkite-Board-Devices-and-Interfaces-1.2606.105-r2.svg?v=59d38853321050e3) · [PNG](espkite-Board-Devices-and-Interfaces-1.2606.105-r2.png?v=661bc36215317e13) · [Printable PDF](espkite-Board-Devices-and-Interfaces-1.2606.105-r2.pdf?v=854c171dcd8e188b)
 
 [Diagram Wiki page](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/wiki/Board-Devices-and-Interfaces-Diagram) · [Board devices and functions](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/wiki/Board-Devices-and-Functions) · [Schematic diagrams](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/wiki/Schematic-Diagrams)
 
