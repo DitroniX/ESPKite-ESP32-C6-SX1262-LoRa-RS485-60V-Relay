@@ -1,5 +1,15 @@
 ## ESPKite, ESP32-C6, SX1262, LoRa, RS485, 5-60V, Relay Outputs
 
+<!-- ditronix-code-introduction -->
+Use this folder to explore the code and firmware for **ESPKite**. The available folders include `Arduino`. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
+<!-- /ditronix-code-introduction -->
+
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/espkite/) · [Jumper settings](https://docs.ditronix.net/projects/espkite/Overview-of-Connectors-and-Jumpers) · [FAQ](https://docs.ditronix.net/projects/espkite/FAQ) · [Board devices](https://docs.ditronix.net/projects/espkite/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/discussions)
+<!-- /ditronix-guide-links -->
+
 <!-- ditronix-code-index -->
 ## Example index
 

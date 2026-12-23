@@ -2,12 +2,14 @@
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/espkite/) · [Jumper settings](https://docs.ditronix.net/projects/espkite/Overview-of-Connectors-and-Jumpers) · [FAQ](https://docs.ditronix.net/projects/espkite/FAQ) · [Board devices](https://docs.ditronix.net/projects/espkite/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/discussions)
+<!-- /ditronix-guide-links -->
+
 ## Welcome to ESPKite
-[![DitroniX WiKi Pages](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relays/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/espkite/)
 
-[![DitroniX FAQ Pages](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20WiKi%20FAQ.png?raw=true)](https://ditronix.github.io/projects/espkite/FAQ.html)
-
-[![DitroniX Discussions](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true)](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/discussions)
 
 [**For Latest Project Updates - Click Here**](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relays#updates)
 
@@ -70,7 +72,6 @@ The ESPKite board has been designed to be compact and practical.
 
 ![ESPKite Bpards](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/ESPKite%20433MHz%20and%20868MHz.png)
 ![ESPKite Enclosures](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/ESPKite%20868MHz%20433MHz.png)
-
 
 
 * A power enable PCB jumper is available to aid LoRa firmware development, or protect the PA if no antenna, or RF load, is fitted.
@@ -138,4 +139,3 @@ Code/
 
 See `Code/` for the complete firmware and example sources.
 <!-- /codex-root-tree -->
-
