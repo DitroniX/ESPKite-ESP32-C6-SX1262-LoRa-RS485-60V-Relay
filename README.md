@@ -1,12 +1,30 @@
-## ESPKite, ESP32-C6, LoRa 868MHz SX1262, LoRa 433MHz SX1268, RS485, 5-60V, Relay Output
+# ESPKite, ESP32-C6, LoRa 868MHz SX1262, LoRa 433MHz SX1268, RS485, 5-60V, Relay Output
 
-**Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
+<!-- ditronix-project-overview -->
+ESPKite combines ESP32-C6, LoRa, RS-485 and a relay for compact wireless monitoring and control projects.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Project overview](https://docs.ditronix.net/projects/espkite/) · [Jumper settings](https://docs.ditronix.net/projects/espkite/Overview-of-Connectors-and-Jumpers) · [FAQ](https://docs.ditronix.net/projects/espkite/FAQ) · [Board devices](https://docs.ditronix.net/projects/espkite/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/espkite/Updates) · [Discussions](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Processor | ESP32-C6 wireless MCU. |
+| LoRa variants | Regional E22 radio-module variants; match antenna and firmware to the board. |
+| Control | Relay output and GPIO connections. |
+| Peripherals | TMP102 temperature sensor, EEPROM and expansion ports. |
+| Power | 5–60 V DC input, with USB-C for programming and development. |
+<!-- /ditronix-project-at-a-glance -->
+
+**Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
+
+
 
 ## Welcome to ESPKite
 
