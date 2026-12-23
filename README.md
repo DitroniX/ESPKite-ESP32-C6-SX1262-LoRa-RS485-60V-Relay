@@ -5,13 +5,12 @@
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/espkite/) · [Jumper settings](https://docs.ditronix.net/projects/espkite/Overview-of-Connectors-and-Jumpers) · [FAQ](https://docs.ditronix.net/projects/espkite/FAQ) · [Board devices](https://docs.ditronix.net/projects/espkite/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/discussions)
+[Project overview](https://docs.ditronix.net/projects/espkite/) · [Jumper settings](https://docs.ditronix.net/projects/espkite/Overview-of-Connectors-and-Jumpers) · [FAQ](https://docs.ditronix.net/projects/espkite/FAQ) · [Board devices](https://docs.ditronix.net/projects/espkite/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/espkite/Updates) · [Discussions](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/discussions)
 <!-- /ditronix-guide-links -->
 
 ## Welcome to ESPKite
 
 
-[**For Latest Project Updates - Click Here**](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relays#updates)
 
 ![ESPKite PreProduction Family](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/ESPKite%20Family%20-%20Feature.png)
 ![ESPKite PreProduction 868MHz](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/blob/main/Datasheets%20and%20Information/ESPKite%20868%20MHz%20-%20Feature.png)
