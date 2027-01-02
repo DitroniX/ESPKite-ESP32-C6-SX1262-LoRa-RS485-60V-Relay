@@ -1,7 +1,7 @@
 ## ESPKite, ESP32-C6, SX1262, LoRa, RS485, 5-60V, Relay Outputs
 
 <!-- ditronix-code-introduction -->
-Use this folder to explore the code and firmware for **ESPKite**. The available folders include `Arduino`. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
+Use this folder to explore the code and firmware for **ESPKite**. The available folders include `Arduino` and `PlatformIO`. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
 <!-- /ditronix-code-introduction -->
 
 <!-- ditronix-guide-links -->
@@ -20,6 +20,7 @@ Read the chosen example’s README, configuration and source header before build
 | Example or folder | What it provides |
 | --- | --- |
 | [Arduino](Arduino/) | Standalone Arduino sketches. Open a sketch from its own folder and follow its board and library settings. |
+| [PlatformIO](PlatformIO/README.md) | Buildable ESPKite bring-up project for the 868 MHz E22-900M22S / SX1262 board, with the corrected DC-input voltage estimate. |
 <!-- /ditronix-code-index -->
 
 ------------
@@ -38,16 +39,16 @@ This folder contains Example Source Code.
   This test code is OPEN SOURCE and formatted for easier viewing.  Although is is not intended for real world use, it may be freely used, or modified as needed.
   It is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 
-[Project README](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay#readme)
+[Project README](https://docs.ditronix.net/projects/espkite/)
 
 ## Further information
 
 | Project resources | Community and support |
 | --- | --- |
-| [Code examples](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/tree/main/Code) for firmware and sketches | [Discussions](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/discussions) for questions and feedback |
-| [Datasheets and information](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/tree/main/Datasheets%20and%20Information) for hardware documentation | [Issues](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/issues) for bug reports and fixes |
-| [Certification](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/tree/main/Certification) for project and component records | [Contact DitroniX](https://ditronix.net/pages/contact) |
-| [Code documentation](https://ditronix.github.io/code/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/) | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
+| [Code examples](https://docs.ditronix.net/code/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/Code) for firmware and sketches | [Discussions](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/discussions) for questions and feedback |
+| [Datasheets and information](https://docs.ditronix.net/code/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/Datasheets%20and%20Information) for hardware documentation | [Issues](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/issues) for bug reports and fixes |
+| [Certification](https://docs.ditronix.net/code/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/Certification) for project and component records | [Contact DitroniX](https://ditronix.net/pages/contact) |
+| [Code documentation](https://docs.ditronix.net/code/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/) | [Other DitroniX projects](https://docs.ditronix.net/) |
 
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
 
@@ -84,4 +85,4 @@ Code/
 
 ## Reference documents
 
-- [Board devices and functions](https://github.com/DitroniX/ESPKite-ESP32-C6-SX1262-LoRa-RS485-60V-Relay/wiki/Board-Devices-and-Functions)
+- [Board devices and functions](https://docs.ditronix.net/projects/espkite/Board-Devices-and-Functions)
