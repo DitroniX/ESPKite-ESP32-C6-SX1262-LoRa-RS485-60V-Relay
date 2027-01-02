@@ -2,12 +2,21 @@
 
 This PlatformIO example exercises the ESPKite ESP32-C6 board's supply-voltage measurement, status LEDs, relay, RS-485, TMP102 temperature sensor and E22-900M22S / SX1262 radio during initial board bring-up.
 
+## Antenna and LoRa power jumper
+
+**REMEMBER: connect a suitable 868 MHz antenna BEFORE transmitting.**
+
+- Switch the board off before changing jumpers or connecting the antenna.
+- **JP1 supplies power to the LoRa module.** For tests without an antenna, remove JP1 while the board is off, then power up to test the other functions.
+- If the radio cannot initialise, the code reports its error and skips LoRa transmissions while continuing the relay, LED, ADC, RS-485 and temperature-output tests. A removed JP1 is one possible cause; an initialisation error can also indicate a radio or wiring fault.
+- Before testing LoRa, power off, connect the antenna, refit JP1 and restart the board.
+
 ## What the code does
 
 - **Cycles the relay once after startup or reset:** switches it on for 500 ms, then off. It stays off during subsequent loops.
 - Blinks the red and green status LEDs during each test loop.
 - Reports the estimated external DC input voltage, using 32 averaged ADC samples and an adjustable input-path voltage-drop correction. Raw ADC counts and ADC-pin voltage are also shown for diagnostics.
-- Starts LoRa test transmissions at **868 MHz / 10 dBm** and prints the RadioLib status code. A zero status means the transmit operation was accepted; it does not confirm reception by another board.
+- When the radio is powered and initialised, starts LoRa test transmissions at **868 MHz / 10 dBm** and prints the RadioLib status code. A zero status means the transmit operation was accepted; it does not confirm reception by another board.
 - Exercises RS-485 transmit enable and sends **Hello World - ESPKite Test** through the 9600-baud RS-485 UART.
 - Displays the onboard TMP102 temperature reading.
 - Repeats the LED, voltage, radio, RS-485 and temperature-output sequence, with a pause between loops. **The relay does not cycle again until the board is reset.**

@@ -5,6 +5,9 @@
 
   ESPKite - Basic Bring Up Test Code - December 2026
 
+  REMEMBER: connect a suitable 868 MHz antenna BEFORE transmitting.
+  For antenna-free tests, power off and remove JP1 (LoRa module power).
+
   Remember!
   - Set the BOARD to Use ESP32C6 Dev Module (or similar).
   - You can also set the BAUD rate up to 921600 to speed up flashing.
@@ -68,6 +71,7 @@ float TemperatureC; // TMP102 Temperature C
 float TemperatureF; // TMP102 Temperature F
 
 boolean CycleOnce = false;
+bool LoRaReady = false;
 
 TMP102 TempSensor;
 SX1262 radio = new Module(SPI_CS, E22_IRQ, E22_NRST, E22_BUSY);
@@ -136,6 +140,11 @@ void adc_test()
 // Send LoRa Packet
 void send_lora_packet()
 {
+  if (!LoRaReady)
+  {
+    Serial.println("LoRa TX skipped: radio unavailable; JP1 may be removed.\n");
+    return;
+  }
   Serial.print("\nSending Packet\n");
   Serial.print(F("startTransmit code "));
   int transmissionState = radio.startTransmit("Hello World!");
@@ -186,6 +195,8 @@ void setup()
   while (!Serial)
     ;
   Serial.println("UART 0 Opened (USB COM Port)");
+  Serial.println("REMEMBER: connect a suitable 868 MHz antenna BEFORE transmitting.");
+  Serial.println("For antenna-free tests, power off and remove JP1 (LoRa power).");
 
   // Initialise UART 1 - RS485 Port
   Serial1.begin(9600, SERIAL_8N1, RXLP, TXLP); // LP
@@ -213,19 +224,18 @@ void setup()
   int state = radio.begin(868.0);
   if (state == RADIOLIB_ERR_NONE)
   {
+    LoRaReady = true;
     Serial.println(F("success!"));
   }
   else
   {
     Serial.print(F("failed, code "));
     Serial.println(state);
-    while (true)
-    {
-      delay(10);
-    }
+    Serial.println("LoRa unavailable: check JP1/radio. Continuing other board tests.");
   }
 
-  radio.setOutputPower(10);
+  if (LoRaReady)
+    radio.setOutputPower(10);
 
   // ADC
   analogReadResolution(12);
