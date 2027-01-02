@@ -71,6 +71,7 @@ Keep the resistor-derived divider ratio separate from the terminal-voltage corre
 
 ## Project files
 
+<!-- ditronix-project-tree -->
 ~~~text
 ESPKite Bring-Up 868MHz Test/
 |-- .gitignore
@@ -81,6 +82,7 @@ ESPKite Bring-Up 868MHz Test/
 +-- src/
     +-- main.cpp
 ~~~
+<!-- /ditronix-project-tree -->
 
 Generated .pio files, editor settings, duplicate optional files and stock include/lib/test placeholder READMEs are excluded from the publication copy. PlatformIO recreates the required build/dependency folders.
 
